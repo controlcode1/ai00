@@ -1,0 +1,67 @@
+# MARKETING STRATEGY FRAMEWORKS — Expert Knowledge Base
+
+## Core Strategy Frameworks
+
+### 1. SOSTAC Framework
+- Situation: Where are we now? (Audit, SWOT)
+- Objectives: Where do we want to be? (SMART goals)
+- Strategy: How do we get there? (Segmentation, Targeting, Positioning)
+- Tactics: What exactly will we do? (7Ps of Marketing)
+- Action: Who does what and when? (Execution plan)
+- Control: How do we measure success? (KPIs, analytics)
+
+### 2. Content Marketing Funnel
+- TOFU (Awareness): Educational content, reels, viral posts
+- MOFU (Consideration): Case studies, testimonials, comparison content
+- BOFU (Decision): Offers, demos, free trials, consultation
+
+### 3. The 7 Cs of Digital Marketing
+- Customer: Know your audience deeply (demographics, psychographics)
+- Content: Valuable, consistent, platform-native
+- Context: Right message at the right time
+- Community: Build tribe, not just followers
+- Convenience: Remove friction from purchase
+- Coherence: Unified brand voice across channels
+- Conversion: Every piece of content has a goal
+
+## Audience Segmentation for Students
+### Demographics
+- Age: 18-26
+- Location: University districts, student housing areas
+- Income: Limited (scholarship, part-time work)
+- Digital: Mobile-first, Instagram + TikTok primary
+
+### Psychographics
+- Values: Authenticity, affordability, Instagrammable experiences
+- Pain points: Tight budgets, need for quiet study spaces, exam stress
+- Motivations: Social status, productivity, FOMO
+
+### Behavioral
+- Visit frequency: 2-5x per week (regular studiers)
+- Peak hours: 10am-2pm weekdays, 7pm-11pm Sunday-Thursday
+- Average spend: 15-40 SAR per visit
+- Decision factor: WiFi quality, power outlets, noise level, price
+
+## Content Mix Strategy (80/20 Rule)
+- 80% Value content (educational, entertaining, inspiring)
+- 20% Promotional content (offers, products, services)
+
+## KPIs for Coffee Shop Social Media
+- Reach: How many unique accounts saw content
+- Engagement Rate: Likes + Comments + Saves / Reach × 100 (target: 3-6%)
+- Story Views: Target 10-15% of followers
+- Website Clicks: Track link in bio clicks
+- DM Inquiries: Direct messages asking about menu/location
+- Foot Traffic Attribution: "How did you hear about us?" at POS
+
+## Monthly Content Strategy for F&B Brands
+Week 1: Brand story + team introduction
+Week 2: Product spotlight + educational content
+Week 3: Customer UGC + testimonials + behind the scenes
+Week 4: Promotion + upcoming events + community engagement
+
+## Seasonal Campaigns for Coffee Shops
+- Exam season: "Fuel Your Focus" — study bundles, extended hours
+- Ramadan: Limited edition drinks, Iftar bundles
+- New Year: New menu launch, resolutions theme
+- Summer: Cold drinks, outdoor seating, BOGO offers
